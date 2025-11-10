@@ -1,11 +1,14 @@
 import { Link } from "react-router-dom";
 import "./Home.css";
+import explore from "../../assets/exploretoday1.png";
+
 
 function Home() {
   return (
     <div className="home-container">
-      <img src="/logo.png" alt="Travel Logo" className="home-logo" />
-      <h1 className="home-title">ExploreWorld</h1>
+     <img src={explore} alt="Travel Logo" className="home-logo" />
+
+      <h1 className="home-title">ExploreToday</h1>
       <p className="home-tagline">Discover beautiful places around the globe 🌍</p>
 
       <Link to="/login">
