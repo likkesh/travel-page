@@ -1,0 +1,41 @@
+.login-container {
+  text-align: center;
+  margin-top: 150px;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to bottom, #ffffff, #e0f7fa);
+  height: 100vh;
+}
+
+.login-heading {
+  color: #00796b;
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+.login-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.yes-btn,
+.no-btn {
+  background-color: #00796b;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.no-btn {
+  background-color: #009688;
+}
+
+.yes-btn:hover,
+.no-btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}

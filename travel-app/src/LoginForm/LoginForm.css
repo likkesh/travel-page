@@ -1,0 +1,53 @@
+.loginform-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 120px;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+  height: 100vh;
+}
+
+.loginform-title {
+  color: #00796b;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.loginform-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.loginform-input {
+  width: 280px;
+  padding: 10px;
+  border: 1px solid #b2dfdb;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+}
+
+.loginform-input:focus {
+  border-color: #00796b;
+  box-shadow: 0 0 4px #80cbc4;
+}
+
+.loginform-btn {
+  background-color: #00796b;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.loginform-btn:hover {
+  background-color: #004d40;
+  transform: scale(1.05);
+}
